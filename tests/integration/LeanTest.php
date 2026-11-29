@@ -17,6 +17,9 @@ class LeanTest extends SurveyorTestCase
 {
     private const WITHOUT = ['flarum-tags', 'fof-seo', 'fof-sitemap', 'ernestdefoe-detour'];
 
+    /** The table prefix sits inside the quotes, hence \w*. */
+    private const GARBAGE = '/^delete from ["`]?\w*(access|email|password|registration)_tokens["`]? /';
+
     private function discussions(int $count): void
     {
         $now = Carbon::now()->subDay()->toDateTimeString();
@@ -63,7 +66,9 @@ class LeanTest extends SurveyorTestCase
 
         $this->assertSame(200, $response->getStatusCode(), $path);
 
-        return $queries;
+        // Core's CollectGarbage middleware deletes expired tokens on a random 2% of
+        // requests (four DELETEs), whichever extensions are enabled: not ours to count.
+        return array_values(array_filter($queries, fn ($q) => ! preg_match(self::GARBAGE, $q)));
     }
 
     /** @return array<string, int> */
