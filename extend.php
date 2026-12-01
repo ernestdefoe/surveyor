@@ -3,10 +3,10 @@
 use ErnestDefoe\Surveyor\Api;
 use ErnestDefoe\Surveyor\Console;
 use ErnestDefoe\Surveyor\IndexNow;
+use ErnestDefoe\Surveyor\Links\RelatedBlock;
 use ErnestDefoe\Surveyor\Rules\Rule;
 use ErnestDefoe\Surveyor\Rules\RuleSet;
 use ErnestDefoe\Surveyor\Settings;
-use ErnestDefoe\Surveyor\Links\RelatedBlock;
 use Flarum\Discussion\Event as DiscussionEvent;
 use Flarum\Extend;
 use Flarum\Frontend\AssetManager;

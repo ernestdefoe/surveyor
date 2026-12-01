@@ -2,9 +2,9 @@
 
 namespace ErnestDefoe\Surveyor\Http;
 
+use Composer\InstalledVersions;
 use ErnestDefoe\Surveyor\Settings;
 use ErnestDefoe\Surveyor\Site;
-use Composer\InstalledVersions;
 use GuzzleHttp\Client;
 use GuzzleHttp\RequestOptions;
 use Throwable;
