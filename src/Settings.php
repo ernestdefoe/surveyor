@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor;
+namespace ErnestDefoe\Surveyor;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 

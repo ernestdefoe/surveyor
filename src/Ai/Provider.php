@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Ai;
+namespace ErnestDefoe\Surveyor\Ai;
 
 /** Writes a meta description. Anthropic first; another provider only needs this interface. */
 interface Provider

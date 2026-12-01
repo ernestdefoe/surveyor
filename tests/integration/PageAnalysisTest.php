@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Crawl\Analyzer;
-use Ernestdefoe\Surveyor\Crawl\Scorer;
-use Ernestdefoe\Surveyor\Http\Page;
+use ErnestDefoe\Surveyor\Crawl\Analyzer;
+use ErnestDefoe\Surveyor\Crawl\Scorer;
+use ErnestDefoe\Surveyor\Http\Page;
 use PHPUnit\Framework\Attributes\Test;
 
 class PageAnalysisTest extends SurveyorTestCase

@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Crawl\Auditor;
-use Ernestdefoe\Surveyor\Crawl\Scorer;
-use Ernestdefoe\Surveyor\Diagnostics\Checks;
-use Ernestdefoe\Surveyor\Google\Opportunities;
-use Ernestdefoe\Surveyor\Guard\Regressions;
-use Ernestdefoe\Surveyor\IndexNow\Sender;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Crawl\Auditor;
+use ErnestDefoe\Surveyor\Crawl\Scorer;
+use ErnestDefoe\Surveyor\Diagnostics\Checks;
+use ErnestDefoe\Surveyor\Google\Opportunities;
+use ErnestDefoe\Surveyor\Guard\Regressions;
+use ErnestDefoe\Surveyor\IndexNow\Sender;
+use ErnestDefoe\Surveyor\Settings;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Database\Query\Builder;

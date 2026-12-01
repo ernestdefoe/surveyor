@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Diagnostics\Checks;
+use ErnestDefoe\Surveyor\Diagnostics\Checks;
 use Psr\Http\Message\ServerRequestInterface;
 
 class DiagnosticsController extends Controller

@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Surveyor;
+namespace ErnestDefoe\Surveyor;
 
-use Ernestdefoe\Surveyor\Http\Fetcher;
-use Ernestdefoe\Surveyor\Http\GuzzleFetcher;
-use Ernestdefoe\Surveyor\IndexNow\GuzzleSubmitter;
-use Ernestdefoe\Surveyor\IndexNow\Submitter;
-use Ernestdefoe\Surveyor\Rules\RuleSet;
+use ErnestDefoe\Surveyor\Http\Fetcher;
+use ErnestDefoe\Surveyor\Http\GuzzleFetcher;
+use ErnestDefoe\Surveyor\IndexNow\GuzzleSubmitter;
+use ErnestDefoe\Surveyor\IndexNow\Submitter;
+use ErnestDefoe\Surveyor\Rules\RuleSet;
 use Flarum\Foundation\AbstractServiceProvider;
 
 class Provider extends AbstractServiceProvider

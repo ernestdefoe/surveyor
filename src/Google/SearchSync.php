@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Google;
+namespace ErnestDefoe\Surveyor\Google;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Illuminate\Database\ConnectionInterface;
 
 /**

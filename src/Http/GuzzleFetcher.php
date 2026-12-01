@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Http;
+namespace ErnestDefoe\Surveyor\Http;
 
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Composer\InstalledVersions;
 use GuzzleHttp\Client;
 use GuzzleHttp\RequestOptions;

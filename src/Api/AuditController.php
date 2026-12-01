@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Crawl\Auditor;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Crawl\Auditor;
+use ErnestDefoe\Surveyor\Settings;
 use Psr\Http\Message\ServerRequestInterface;
 
 /**

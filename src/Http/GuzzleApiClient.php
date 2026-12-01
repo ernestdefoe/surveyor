@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Http;
+namespace ErnestDefoe\Surveyor\Http;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\RequestOptions;

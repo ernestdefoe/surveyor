@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Security;
+namespace ErnestDefoe\Surveyor\Security;
 
 use Carbon\Carbon;
 use Flarum\Foundation\Paths;

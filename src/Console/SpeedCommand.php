@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Console;
+namespace ErnestDefoe\Surveyor\Console;
 
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Speed\PageSpeed;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Speed\PageSpeed;
 use Flarum\Console\AbstractCommand;
 
 /**

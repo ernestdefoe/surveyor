@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\IndexNow;
+namespace ErnestDefoe\Surveyor\IndexNow;
 
-use Ernestdefoe\Surveyor\Http\GuzzleFetcher;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Http\GuzzleFetcher;
+use ErnestDefoe\Surveyor\Site;
 use GuzzleHttp\Client;
 use GuzzleHttp\RequestOptions;
 use Throwable;

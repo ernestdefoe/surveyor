@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Rules;
+namespace ErnestDefoe\Surveyor\Rules;
 
 use Carbon\Carbon;
 use Flarum\Database\AbstractModel;

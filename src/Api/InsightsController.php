@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Guard\Regressions;
-use Ernestdefoe\Surveyor\Links\Graph;
-use Ernestdefoe\Surveyor\Links\Related;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Guard\Regressions;
+use ErnestDefoe\Surveyor\Links\Graph;
+use ErnestDefoe\Surveyor\Links\Related;
+use ErnestDefoe\Surveyor\Site;
 use Flarum\Discussion\Discussion;
 use Flarum\User\Guest;
 use Psr\Http\Message\ServerRequestInterface;

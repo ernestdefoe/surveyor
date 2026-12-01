@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
 use Carbon\Carbon;
 use PHPUnit\Framework\Attributes\Test;

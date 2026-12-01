@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Guard;
+namespace ErnestDefoe\Surveyor\Guard;
 
 use Illuminate\Database\ConnectionInterface;
 

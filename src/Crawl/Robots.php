@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Crawl;
+namespace ErnestDefoe\Surveyor\Crawl;
 
 /**
  * The parts of robots.txt a crawler must obey: the group for "surveyor" if

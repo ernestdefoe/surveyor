@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Crawl;
+namespace ErnestDefoe\Surveyor\Crawl;
 
-use Ernestdefoe\Surveyor\Rules\RuleSet;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Rules\RuleSet;
+use ErnestDefoe\Surveyor\Site;
 
 /**
  * Which of the forum's addresses the crawler may fetch. Private and personal

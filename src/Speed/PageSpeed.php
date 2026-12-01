@@ -1,13 +1,13 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Speed;
+namespace ErnestDefoe\Surveyor\Speed;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Http\ApiClient;
-use Ernestdefoe\Surveyor\Http\ApiLog;
-use Ernestdefoe\Surveyor\Security\Secrets;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Http\ApiClient;
+use ErnestDefoe\Surveyor\Http\ApiLog;
+use ErnestDefoe\Surveyor\Security\Secrets;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Illuminate\Database\ConnectionInterface;
 
 /**

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Console;
+namespace ErnestDefoe\Surveyor\Console;
 
-use Ernestdefoe\Surveyor\IndexNow\Sender;
+use ErnestDefoe\Surveyor\IndexNow\Sender;
 use Flarum\Console\AbstractCommand;
 
 class IndexNowCommand extends AbstractCommand

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\IndexNow\Submitter;
+use ErnestDefoe\Surveyor\IndexNow\Submitter;
 
 class FakeSubmitter implements Submitter
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Console;
+namespace ErnestDefoe\Surveyor\Console;
 
-use Ernestdefoe\Surveyor\Google\SearchSync;
+use ErnestDefoe\Surveyor\Google\SearchSync;
 use Flarum\Console\AbstractCommand;
 use Symfony\Component\Console\Input\InputOption;
 

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Google;
+namespace ErnestDefoe\Surveyor\Google;
 
 use RuntimeException;
 

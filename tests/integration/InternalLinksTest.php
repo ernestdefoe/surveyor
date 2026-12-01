@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Links\Related;
+use ErnestDefoe\Surveyor\Links\Related;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use PHPUnit\Framework\Attributes\Test;

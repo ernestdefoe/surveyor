@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Google;
+namespace ErnestDefoe\Surveyor\Google;
 
 /** A Google service account key file, checked. Never logged, never shown. */
 final class ServiceAccount

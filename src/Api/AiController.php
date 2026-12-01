@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Ai\AnthropicProvider;
-use Ernestdefoe\Surveyor\Ai\Describer;
-use Ernestdefoe\Surveyor\Http\ApiLog;
-use Ernestdefoe\Surveyor\Security\Secrets;
+use ErnestDefoe\Surveyor\Ai\AnthropicProvider;
+use ErnestDefoe\Surveyor\Ai\Describer;
+use ErnestDefoe\Surveyor\Http\ApiLog;
+use ErnestDefoe\Surveyor\Security\Secrets;
 use Psr\Http\Message\ServerRequestInterface;
 
 class AiController extends Controller

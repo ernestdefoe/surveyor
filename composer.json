@@ -43,6 +43,9 @@
         "ext-openssl": "*",
         "ext-json": "*"
     },
+    "conflict": {
+        "ernestdefoe/detour": "<1.0.1"
+    },
     "extra": {
         "flarum-extension": {
             "title": "Surveyor",
@@ -64,12 +67,13 @@
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Surveyor\\": "src/"
-        }
+            "ErnestDefoe\\Surveyor\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Surveyor\\Tests\\": "tests/"
+            "ErnestDefoe\\Surveyor\\Tests\\": "tests/"
         }
     },
     "require-dev": {

@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Ai;
+namespace ErnestDefoe\Surveyor\Ai;
 
-use Ernestdefoe\Surveyor\Http\ApiClient;
-use Ernestdefoe\Surveyor\Security\Secrets;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Http\ApiClient;
+use ErnestDefoe\Surveyor\Security\Secrets;
+use ErnestDefoe\Surveyor\Settings;
 
 /**
  * Anthropic's Messages API, over plain HTTPS through the injectable client

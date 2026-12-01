@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Security\Secrets;
+use ErnestDefoe\Surveyor\Security\Secrets;
 use PHPUnit\Framework\Attributes\Test;
 
 class SecretsTest extends SurveyorTestCase

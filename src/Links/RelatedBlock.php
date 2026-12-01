@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Links;
+namespace ErnestDefoe\Surveyor\Links;
 
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Settings;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Schema;

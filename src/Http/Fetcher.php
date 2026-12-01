@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Http;
+namespace ErnestDefoe\Surveyor\Http;
 
 /**
  * Fetches a page of this forum as a guest. Bound in the container so tests

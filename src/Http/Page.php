@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Http;
+namespace ErnestDefoe\Surveyor\Http;
 
 /** What came back for one address, after any redirects on the forum itself. */
 final class Page

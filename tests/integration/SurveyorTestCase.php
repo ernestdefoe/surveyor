@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Http\Fetcher;
-use Ernestdefoe\Surveyor\IndexNow\Submitter;
+use ErnestDefoe\Surveyor\Http\Fetcher;
+use ErnestDefoe\Surveyor\IndexNow\Submitter;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
@@ -60,7 +60,7 @@ abstract class SurveyorTestCase extends TestCase
         $this->http = new FakeApiClient();
         $container->instance(Fetcher::class, $this->fetcher);
         $container->instance(Submitter::class, $this->submitter);
-        $container->instance(\Ernestdefoe\Surveyor\Http\ApiClient::class, $this->http);
+        $container->instance(\ErnestDefoe\Surveyor\Http\ApiClient::class, $this->http);
     }
 
     protected function make(string $class): mixed

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Crawl;
+namespace ErnestDefoe\Surveyor\Crawl;
 
 /**
  * A page's score out of 100: every check that fails takes its weight off.

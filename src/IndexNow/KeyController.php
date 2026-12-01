@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\IndexNow;
+namespace ErnestDefoe\Surveyor\IndexNow;
 
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Settings;
 use Laminas\Diactoros\Response\TextResponse;
 use Psr\Http\Message\ResponseInterface;
 use Psr\Http\Message\ServerRequestInterface;

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Crawl;
+namespace ErnestDefoe\Surveyor\Crawl;
 
-use Ernestdefoe\Surveyor\Http\Page;
+use ErnestDefoe\Surveyor\Http\Page;
 use Flarum\Discussion\Discussion;
 use Flarum\User\User;
 use Illuminate\Database\ConnectionInterface;

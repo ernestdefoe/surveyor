@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Speed\PageSpeed;
+use ErnestDefoe\Surveyor\Speed\PageSpeed;
 use PHPUnit\Framework\Attributes\Test;
 
 class SpeedTest extends SurveyorTestCase

@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Crawl\Eligibility;
-use Ernestdefoe\Surveyor\Crawl\Robots;
-use Ernestdefoe\Surveyor\Http\GuzzleFetcher;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Crawl\Eligibility;
+use ErnestDefoe\Surveyor\Crawl\Robots;
+use ErnestDefoe\Surveyor\Http\GuzzleFetcher;
+use ErnestDefoe\Surveyor\Site;
 use PHPUnit\Framework\Attributes\Test;
 
 class UrlEligibilityTest extends SurveyorTestCase

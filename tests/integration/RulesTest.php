@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Crawl\Eligibility;
-use Ernestdefoe\Surveyor\Rules\Matcher;
-use Ernestdefoe\Surveyor\Rules\Rule;
+use ErnestDefoe\Surveyor\Crawl\Eligibility;
+use ErnestDefoe\Surveyor\Rules\Matcher;
+use ErnestDefoe\Surveyor\Rules\Rule;
 use PHPUnit\Framework\Attributes\Test;
 
 class RulesTest extends SurveyorTestCase

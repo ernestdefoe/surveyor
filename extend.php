@@ -1,12 +1,12 @@
 <?php
 
-use Ernestdefoe\Surveyor\Api;
-use Ernestdefoe\Surveyor\Console;
-use Ernestdefoe\Surveyor\IndexNow;
-use Ernestdefoe\Surveyor\Rules\Rule;
-use Ernestdefoe\Surveyor\Rules\RuleSet;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Links\RelatedBlock;
+use ErnestDefoe\Surveyor\Api;
+use ErnestDefoe\Surveyor\Console;
+use ErnestDefoe\Surveyor\IndexNow;
+use ErnestDefoe\Surveyor\Rules\Rule;
+use ErnestDefoe\Surveyor\Rules\RuleSet;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Links\RelatedBlock;
 use Flarum\Discussion\Event as DiscussionEvent;
 use Flarum\Extend;
 use Flarum\Frontend\AssetManager;
@@ -34,7 +34,7 @@ return [
     $settings,
 
     (new Extend\ServiceProvider())
-        ->register(Ernestdefoe\Surveyor\Provider::class),
+        ->register(ErnestDefoe\Surveyor\Provider::class),
 
     // One upsert when a discussion changes, and only while IndexNow is on.
     (new Extend\Event())

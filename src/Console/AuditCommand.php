@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Console;
+namespace ErnestDefoe\Surveyor\Console;
 
-use Ernestdefoe\Surveyor\Crawl\Auditor;
-use Ernestdefoe\Surveyor\Diagnostics\Checks;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Crawl\Auditor;
+use ErnestDefoe\Surveyor\Diagnostics\Checks;
+use ErnestDefoe\Surveyor\Settings;
 use Flarum\Console\AbstractCommand;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Symfony\Component\Console\Input\InputOption;

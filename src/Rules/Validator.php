@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Rules;
+namespace ErnestDefoe\Surveyor\Rules;
 
 use Flarum\Foundation\ValidationException;
 use Symfony\Contracts\Translation\TranslatorInterface;

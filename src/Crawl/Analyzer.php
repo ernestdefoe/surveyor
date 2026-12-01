@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Crawl;
+namespace ErnestDefoe\Surveyor\Crawl;
 
 use DOMDocument;
 use DOMElement;
 use DOMXPath;
-use Ernestdefoe\Surveyor\Http\Page;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Http\Page;
+use ErnestDefoe\Surveyor\Site;
 
 /**
  * Reads the SEO signals from a page's HTML. Only text and numbers come out:

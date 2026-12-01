@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Crawl;
+namespace ErnestDefoe\Surveyor\Crawl;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Http\Fetcher;
-use Ernestdefoe\Surveyor\Http\Page;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Http\Fetcher;
+use ErnestDefoe\Surveyor\Http\Page;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Illuminate\Database\ConnectionInterface;
 use XMLReader;
 

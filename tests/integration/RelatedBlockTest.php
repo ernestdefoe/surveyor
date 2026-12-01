@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Links\RelatedBlock;
+use ErnestDefoe\Surveyor\Links\RelatedBlock;
 use PHPUnit\Framework\Attributes\Test;
 
 /**

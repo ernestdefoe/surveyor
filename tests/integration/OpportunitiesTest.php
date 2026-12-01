@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Google\Opportunities;
+use ErnestDefoe\Surveyor\Google\Opportunities;
 use PHPUnit\Framework\Attributes\Test;
 
 class OpportunitiesTest extends SurveyorTestCase

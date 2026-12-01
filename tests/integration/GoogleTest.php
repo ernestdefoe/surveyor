@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Google\Google;
-use Ernestdefoe\Surveyor\Google\Inspector;
-use Ernestdefoe\Surveyor\Google\Jwt;
-use Ernestdefoe\Surveyor\Google\SearchSync;
-use Ernestdefoe\Surveyor\Google\ServiceAccount;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Google\Google;
+use ErnestDefoe\Surveyor\Google\Inspector;
+use ErnestDefoe\Surveyor\Google\Jwt;
+use ErnestDefoe\Surveyor\Google\SearchSync;
+use ErnestDefoe\Surveyor\Google\ServiceAccount;
+use ErnestDefoe\Surveyor\Settings;
 use PHPUnit\Framework\Attributes\Test;
 
 class GoogleTest extends SurveyorTestCase

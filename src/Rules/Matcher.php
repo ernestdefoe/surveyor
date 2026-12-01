@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Rules;
+namespace ErnestDefoe\Surveyor\Rules;
 
 /**
  * Turns a rule into a regular expression and runs it safely. A path is

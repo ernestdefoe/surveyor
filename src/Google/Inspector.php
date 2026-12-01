@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Google;
+namespace ErnestDefoe\Surveyor\Google;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Http\ApiLog;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Http\ApiLog;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Illuminate\Database\ConnectionInterface;
 

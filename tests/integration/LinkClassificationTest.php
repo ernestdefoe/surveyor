@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Crawl\Classifier;
-use Ernestdefoe\Surveyor\Http\Page;
+use ErnestDefoe\Surveyor\Crawl\Classifier;
+use ErnestDefoe\Surveyor\Http\Page;
 use PHPUnit\Framework\Attributes\Test;
 
 class LinkClassificationTest extends SurveyorTestCase

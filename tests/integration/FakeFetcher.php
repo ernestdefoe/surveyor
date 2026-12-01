@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Http\Fetcher;
-use Ernestdefoe\Surveyor\Http\Page;
+use ErnestDefoe\Surveyor\Http\Fetcher;
+use ErnestDefoe\Surveyor\Http\Page;
 
 /** Answers from a map of address => Page. Anything else is a 404. Never touches the network. */
 class FakeFetcher implements Fetcher

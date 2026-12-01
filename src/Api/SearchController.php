@@ -1,17 +1,17 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Google\Google;
-use Ernestdefoe\Surveyor\Google\Inspector;
-use Ernestdefoe\Surveyor\Google\SearchSync;
-use Ernestdefoe\Surveyor\Google\ServiceAccount;
-use Ernestdefoe\Surveyor\Google\Sitemaps;
-use Ernestdefoe\Surveyor\Http\ApiLog;
-use Ernestdefoe\Surveyor\Security\Secrets;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Google\Google;
+use ErnestDefoe\Surveyor\Google\Inspector;
+use ErnestDefoe\Surveyor\Google\SearchSync;
+use ErnestDefoe\Surveyor\Google\ServiceAccount;
+use ErnestDefoe\Surveyor\Google\Sitemaps;
+use ErnestDefoe\Surveyor\Http\ApiLog;
+use ErnestDefoe\Surveyor\Security\Secrets;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Flarum\Foundation\ValidationException;
 use Illuminate\Database\ConnectionInterface;
 use Psr\Http\Message\ServerRequestInterface;

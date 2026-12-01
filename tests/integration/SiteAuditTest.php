@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Crawl\Auditor;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Crawl\Auditor;
+use ErnestDefoe\Surveyor\Settings;
 use PHPUnit\Framework\Attributes\Test;
 
 class SiteAuditTest extends SurveyorTestCase
@@ -25,7 +25,7 @@ class SiteAuditTest extends SurveyorTestCase
             .'<a href="/d/2-secret-garden-plans">secret</a> <a href="/d/99-gone">gone</a> <a href="https://example.com/x">out</a>'
             .' <a href="/notifications">n</a> <a href="/old-page">old</a>', "$base/d/1-welcome"));
         $this->fetcher->html("$base/t/roses", self::html('Roses', '<p>Few words</p>', "$base/t/roses", 'Short'));
-        $this->fetcher->pages["$base/old-page"] = new \Ernestdefoe\Surveyor\Http\Page("$base/old-page", 200, ['content-type' => 'text/html'],
+        $this->fetcher->pages["$base/old-page"] = new \ErnestDefoe\Surveyor\Http\Page("$base/old-page", 200, ['content-type' => 'text/html'],
             self::html('Moved here page title', self::words(80), "$base/new-page"), "$base/new-page", [['status' => 301, 'location' => "$base/new-page"]], 40, 100);
     }
 

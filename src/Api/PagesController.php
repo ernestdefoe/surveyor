@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Crawl\Classifier;
-use Ernestdefoe\Surveyor\Crawl\Scorer;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Crawl\Classifier;
+use ErnestDefoe\Surveyor\Crawl\Scorer;
+use ErnestDefoe\Surveyor\Site;
 use Flarum\Http\Exception\RouteNotFoundException;
 use Illuminate\Database\ConnectionInterface;
 use Psr\Http\Message\ServerRequestInterface;

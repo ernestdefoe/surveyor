@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\IndexNow;
+namespace ErnestDefoe\Surveyor\IndexNow;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Settings;
 use Flarum\Post\Event as PostEvent;
 use Illuminate\Database\ConnectionInterface;
 

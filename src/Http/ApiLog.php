@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Http;
+namespace ErnestDefoe\Surveyor\Http;
 
 use Carbon\Carbon;
 use Illuminate\Contracts\Cache\Repository as Cache;

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Site;
 
 /** Rows as the admin sees them: plain values, never markup. */
 final class Present

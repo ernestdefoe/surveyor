@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Google\Opportunities;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Google\Opportunities;
+use ErnestDefoe\Surveyor\Site;
 use Illuminate\Database\ConnectionInterface;
 use Psr\Http\Message\ServerRequestInterface;
 

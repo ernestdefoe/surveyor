@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Ai\Describer;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Ai\Describer;
+use ErnestDefoe\Surveyor\Settings;
 use FoF\Seo\SeoMeta\SeoMeta;
 use PHPUnit\Framework\Attributes\Test;
 

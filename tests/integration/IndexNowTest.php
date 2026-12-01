@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\IndexNow\Sender;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\IndexNow\Sender;
+use ErnestDefoe\Surveyor\Settings;
 use PHPUnit\Framework\Attributes\Test;
 
 class IndexNowTest extends SurveyorTestCase
@@ -92,7 +92,7 @@ class IndexNowTest extends SurveyorTestCase
     {
         $this->on();
         $this->fakes();
-        $listener = $this->make(\Ernestdefoe\Surveyor\IndexNow\Listener::class);
+        $listener = $this->make(\ErnestDefoe\Surveyor\IndexNow\Listener::class);
 
         // Private (2) and hidden (3), never sent before: dropped without a request.
         $listener->touch(2);
@@ -119,7 +119,7 @@ class IndexNowTest extends SurveyorTestCase
         $this->on();
         $this->fakes();
         $this->submitter->status = 429;
-        $this->make(\Ernestdefoe\Surveyor\IndexNow\Listener::class)->touch(1);
+        $this->make(\ErnestDefoe\Surveyor\IndexNow\Listener::class)->touch(1);
 
         $this->assertSame(0, $this->sendQueue());
         $this->assertSame([1], $this->queued());

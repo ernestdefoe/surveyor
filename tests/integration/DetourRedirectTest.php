@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Redirect;
 use PHPUnit\Framework\Attributes\Test;
 
 class DetourRedirectTest extends SurveyorTestCase

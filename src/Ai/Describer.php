@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Ai;
+namespace ErnestDefoe\Surveyor\Ai;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Http\ApiLog;
-use Ernestdefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Http\ApiLog;
+use ErnestDefoe\Surveyor\Settings;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\CommentPost;
 use Flarum\User\Guest;

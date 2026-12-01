@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Google;
+namespace ErnestDefoe\Surveyor\Google;
 
 /**
  * Where a page could win more clicks, from its last 28 days in search.

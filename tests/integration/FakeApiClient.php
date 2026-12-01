@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Tests\integration;
+namespace ErnestDefoe\Surveyor\Tests\integration;
 
-use Ernestdefoe\Surveyor\Http\ApiClient;
+use ErnestDefoe\Surveyor\Http\ApiClient;
 
 /**
  * Answers outside calls from a list of (address fragment => answer). The

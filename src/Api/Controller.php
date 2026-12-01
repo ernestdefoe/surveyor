@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
 use Flarum\Http\Exception\RouteNotFoundException;
 use Flarum\Http\RequestUtil;

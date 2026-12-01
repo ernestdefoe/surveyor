@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Google;
+namespace ErnestDefoe\Surveyor\Google;
 
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Site;
 
 /** FoF Sitemap's sitemap, as Search Console knows it: list and submit. */
 class Sitemaps

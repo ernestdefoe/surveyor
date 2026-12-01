@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Detour\Redirect;
-use Ernestdefoe\Detour\Rules\Validator as DetourValidator;
-use Ernestdefoe\Surveyor\Crawl\Auditor;
-use Ernestdefoe\Surveyor\Crawl\Classifier;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Detour\Redirect;
+use ErnestDefoe\Detour\Rules\Validator as DetourValidator;
+use ErnestDefoe\Surveyor\Crawl\Auditor;
+use ErnestDefoe\Surveyor\Crawl\Classifier;
+use ErnestDefoe\Surveyor\Site;
 use Flarum\Http\Exception\RouteNotFoundException;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Database\Query\Builder;

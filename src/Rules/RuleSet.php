@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Rules;
+namespace ErnestDefoe\Surveyor\Rules;
 
 /**
  * The enabled rules, read once per process (a crawl tick, a submission)

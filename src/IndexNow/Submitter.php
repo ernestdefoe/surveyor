@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\IndexNow;
+namespace ErnestDefoe\Surveyor\IndexNow;
 
 /** Sends one IndexNow request. Bound in the container so tests use a fake. */
 interface Submitter

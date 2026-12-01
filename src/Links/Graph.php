@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Links;
+namespace ErnestDefoe\Surveyor\Links;
 
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Database\Query\Builder;

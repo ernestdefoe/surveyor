@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Api;
+namespace ErnestDefoe\Surveyor\Api;
 
-use Ernestdefoe\Surveyor\Crawl\Eligibility;
-use Ernestdefoe\Surveyor\Rules\Rule;
-use Ernestdefoe\Surveyor\Rules\RuleSet;
-use Ernestdefoe\Surveyor\Rules\Validator;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Crawl\Eligibility;
+use ErnestDefoe\Surveyor\Rules\Rule;
+use ErnestDefoe\Surveyor\Rules\RuleSet;
+use ErnestDefoe\Surveyor\Rules\Validator;
+use ErnestDefoe\Surveyor\Site;
 use Psr\Http\Message\ServerRequestInterface;
 
 class RulesController extends Controller

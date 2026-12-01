@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\IndexNow;
+namespace ErnestDefoe\Surveyor\IndexNow;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Crawl\Eligibility;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Crawl\Eligibility;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\SlugManager;
 use Flarum\Http\UrlGenerator;

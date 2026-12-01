@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Http;
+namespace ErnestDefoe\Surveyor\Http;
 
 /**
  * Requests to outside services (Google, PageSpeed Insights, the AI

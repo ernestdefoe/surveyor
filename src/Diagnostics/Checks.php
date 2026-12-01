@@ -1,17 +1,17 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Diagnostics;
+namespace ErnestDefoe\Surveyor\Diagnostics;
 
 use Carbon\Carbon;
-use Ernestdefoe\Surveyor\Crawl\Analyzer;
-use Ernestdefoe\Surveyor\Crawl\Robots;
-use Ernestdefoe\Surveyor\Google\SearchSync;
-use Ernestdefoe\Surveyor\Http\ApiLog;
-use Ernestdefoe\Surveyor\Http\Fetcher;
-use Ernestdefoe\Surveyor\Security\Secrets;
-use Ernestdefoe\Surveyor\Http\Page;
-use Ernestdefoe\Surveyor\Settings;
-use Ernestdefoe\Surveyor\Site;
+use ErnestDefoe\Surveyor\Crawl\Analyzer;
+use ErnestDefoe\Surveyor\Crawl\Robots;
+use ErnestDefoe\Surveyor\Google\SearchSync;
+use ErnestDefoe\Surveyor\Http\ApiLog;
+use ErnestDefoe\Surveyor\Http\Fetcher;
+use ErnestDefoe\Surveyor\Security\Secrets;
+use ErnestDefoe\Surveyor\Http\Page;
+use ErnestDefoe\Surveyor\Settings;
+use ErnestDefoe\Surveyor\Site;
 use Flarum\Extension\ExtensionManager;
 use Flarum\Foundation\ApplicationInfoProvider;
 use Illuminate\Contracts\Cache\Repository as Cache;

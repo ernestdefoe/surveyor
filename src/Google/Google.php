@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Surveyor\Google;
+namespace ErnestDefoe\Surveyor\Google;
 
-use Ernestdefoe\Surveyor\Http\ApiClient;
-use Ernestdefoe\Surveyor\Http\ApiLog;
-use Ernestdefoe\Surveyor\Security\Secrets;
+use ErnestDefoe\Surveyor\Http\ApiClient;
+use ErnestDefoe\Surveyor\Http\ApiLog;
+use ErnestDefoe\Surveyor\Security\Secrets;
 use Illuminate\Contracts\Cache\Repository as Cache;
 
 /**
