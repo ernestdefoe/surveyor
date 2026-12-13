@@ -81,18 +81,24 @@ class SearchController extends Controller
         $json = trim((string) ($body['key'] ?? ''));
         $property = trim((string) ($body['property'] ?? $this->settings->get('google_property')));
 
+        // Everything is checked before anything is stored: a bad property must
+        // never replace a key that works.
+        $account = null;
         if ($json !== '') {
             $account = ServiceAccount::parse($json);
             if (! $account instanceof ServiceAccount) {
                 $this->fail('key', 'google_key_'.$account);
             }
-            $this->secrets->put(Secrets::GOOGLE, $json, $account->email);
         } elseif (! $this->secrets->has(Secrets::GOOGLE)) {
             $this->fail('key', 'google_key_not_service_account');
         }
 
         if (! $this->sync->propertyValid($property)) {
             $this->fail('property', 'google_property_invalid');
+        }
+
+        if ($account instanceof ServiceAccount) {
+            $this->secrets->put(Secrets::GOOGLE, $json, $account->email);
         }
         $this->settings->set('google_property', $property);
 

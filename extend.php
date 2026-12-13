@@ -6,7 +6,6 @@ use ErnestDefoe\Surveyor\IndexNow;
 use ErnestDefoe\Surveyor\Links\RelatedBlock;
 use ErnestDefoe\Surveyor\Rules\Rule;
 use ErnestDefoe\Surveyor\Rules\RuleSet;
-use ErnestDefoe\Surveyor\Settings;
 use Flarum\Discussion\Event as DiscussionEvent;
 use Flarum\Extend;
 use Flarum\Frontend\AssetManager;
@@ -14,11 +13,35 @@ use Flarum\Post\Event as PostEvent;
 use Flarum\Settings\Event\Saved as SettingsSaved;
 use Illuminate\Console\Scheduling\Event;
 
-$settings = new Extend\Settings();
-
-foreach (Settings::DEFAULTS as $key => $value) {
-    $settings->default(Settings::key($key), $value);
-}
+/*
+ * 🚨 String literals, never Settings::DEFAULTS or Settings::key(): extend.php
+ * runs on every request, and reading one of Surveyor's own classes here
+ * autoloads it at boot. While a deploy is updating Composer's files that load
+ * can fail and take every request down with it. Settings::DEFAULTS stays the
+ * source of truth; tests/unit/ExtendPhpTest checks the two agree.
+ */
+$settings = (new Extend\Settings())
+    ->default('ernestdefoe-surveyor.audit_frequency', 'weekly')
+    ->default('ernestdefoe-surveyor.max_pages', '500')
+    ->default('ernestdefoe-surveyor.pages_per_minute', '20')
+    ->default('ernestdefoe-surveyor.timeout', '10')
+    ->default('ernestdefoe-surveyor.keep_runs', '12')
+    ->default('ernestdefoe-surveyor.indexnow_enabled', '0')
+    ->default('ernestdefoe-surveyor.indexnow_key', '')
+    ->default('ernestdefoe-surveyor.google_property', '')
+    ->default('ernestdefoe-surveyor.google_refresh', 'daily')
+    ->default('ernestdefoe-surveyor.google_refreshed_at', '')
+    ->default('ernestdefoe-surveyor.inspect_daily', '200')
+    ->default('ernestdefoe-surveyor.speed_daily', '25')
+    ->default('ernestdefoe-surveyor.speed_schedule', 'off')
+    ->default('ernestdefoe-surveyor.speed_pages', '10')
+    ->default('ernestdefoe-surveyor.speed_scheduled_at', '')
+    ->default('ernestdefoe-surveyor.ai_enabled', '0')
+    ->default('ernestdefoe-surveyor.ai_model', 'claude-haiku-5-5')
+    ->default('ernestdefoe-surveyor.ai_daily', '50')
+    ->default('ernestdefoe-surveyor.ai_monthly_tokens', '500000')
+    ->default('ernestdefoe-surveyor.related_enabled', '0')
+    ->default('ernestdefoe-surveyor.related_count', '5');
 
 return [
     // Admin. The forum loads nothing of Surveyor's (no JS, no CSS, no payload)
@@ -73,7 +96,7 @@ return [
     // the forum loads: have Flarum rebuild them on the next request.
     (new Extend\Event())
         ->listen(SettingsSaved::class, function (SettingsSaved $event): void {
-            if (array_key_exists(Settings::key('related_enabled'), $event->settings)) {
+            if (array_key_exists('ernestdefoe-surveyor.related_enabled', $event->settings)) {
                 resolve(AssetManager::class)->markDirty();
             }
         }),
@@ -81,7 +104,7 @@ return [
     // Off by default. Only while it is on does the forum load anything of
     // Surveyor's: a small script, and a cached list on the discussion API.
     (new Extend\Conditional())
-        ->whenSetting(Settings::key('related_enabled'), '1', RelatedBlock::class),
+        ->whenSetting('ernestdefoe-surveyor.related_enabled', '1', RelatedBlock::class),
 
     // The IndexNow key file: /{key}.txt, below the forum's folder.
     (new Extend\Routes('forum'))

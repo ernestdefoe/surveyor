@@ -152,7 +152,12 @@ class Describer
             return 'empty';
         }
 
-        $discussion = Discussion::query()->find($discussionId);
+        // The same gates as preview(): the API can be called directly.
+        if (! $this->enabled()) {
+            return 'off';
+        }
+
+        $discussion = Discussion::whereVisibleTo(new Guest())->whereKey($discussionId)->first();
         if (! $discussion) {
             return 'not_public';
         }

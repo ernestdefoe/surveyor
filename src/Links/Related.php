@@ -3,6 +3,7 @@
 namespace ErnestDefoe\Surveyor\Links;
 
 use Flarum\Discussion\Discussion;
+use Flarum\Extension\ExtensionManager;
 use Flarum\Http\SlugManager;
 use Flarum\User\Guest;
 use Illuminate\Contracts\Cache\Repository as Cache;
@@ -26,6 +27,7 @@ class Related
     public function __construct(
         protected SlugManager $slugs,
         protected Cache $cache,
+        protected ExtensionManager $extensions,
     ) {
     }
 
@@ -42,6 +44,12 @@ class Related
     /** @return list<array{id: int, title: string, slug: string, score: int, sharedTags: int, sharedWords: list<string>}> */
     public function find(Discussion $discussion, int $limit): array
     {
+        // Related means "shares a tag": without the Tags extension there is no
+        // discussion_tag table to read, and nothing to rank by.
+        if (! $this->extensions->isEnabled('flarum-tags')) {
+            return [];
+        }
+
         $candidates = Discussion::whereVisibleTo(new Guest())
             ->join('discussion_tag as surveyor_dt', 'surveyor_dt.discussion_id', '=', 'discussions.id')
             ->whereIn('surveyor_dt.tag_id', fn ($q) => $q->from('discussion_tag')->where('discussion_id', $discussion->id)->select('tag_id'))

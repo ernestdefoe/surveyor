@@ -77,6 +77,23 @@ class GoogleTest extends SurveyorTestCase
     }
 
     #[Test]
+    public function an_invalid_property_never_replaces_a_working_key(): void
+    {
+        $this->connect();
+        $secrets = $this->app()->getContainer()->make(\ErnestDefoe\Surveyor\Security\Secrets::class);
+        $before = $secrets->get(\ErnestDefoe\Surveyor\Security\Secrets::GOOGLE);
+
+        $other = json_decode(self::account()['json'], true);
+        $other['client_email'] = 'someone-else@other-project.iam.gserviceaccount.com';
+        $response = $this->api('POST', '/search/connect', ['key' => json_encode($other), 'property' => 'https://example.com/']);
+
+        $this->assertSame(422, $response->getStatusCode(), (string) $response->getBody());
+        $this->assertSame($before, $secrets->get(\ErnestDefoe\Surveyor\Security\Secrets::GOOGLE));
+        $this->assertSame('surveyor@test-project.iam.gserviceaccount.com', $secrets->label(\ErnestDefoe\Surveyor\Security\Secrets::GOOGLE));
+        $this->assertSame('sc-domain:localhost', $this->app()->getContainer()->make(Settings::class)->get('google_property'));
+    }
+
+    #[Test]
     public function bad_keys_and_properties_are_refused(): void
     {
         $this->assertSame('not_service_account', ServiceAccount::parse('{"type":"authorized_user"}'));

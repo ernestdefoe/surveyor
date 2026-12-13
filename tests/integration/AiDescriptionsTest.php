@@ -130,6 +130,22 @@ class AiDescriptionsTest extends SurveyorTestCase
     }
 
     #[Test]
+    public function applying_checks_the_same_gates_as_previewing(): void
+    {
+        // Off: the API refuses, whatever text it is sent.
+        $this->fakes();
+        $this->assertSame('off', $this->json($this->api('POST', '/ai/apply', ['id' => 1, 'text' => 'A description sent straight to the API.']))['error']);
+    }
+
+    #[Test]
+    public function applying_never_writes_to_a_discussion_guests_cannot_see(): void
+    {
+        $this->on();
+        $this->assertSame('not_public', $this->json($this->api('POST', '/ai/apply', ['id' => 2, 'text' => 'A description for a private discussion.']))['error']);
+        $this->assertSame('not_public', $this->json($this->api('POST', '/ai/apply', ['id' => 3, 'text' => 'A description for a hidden discussion.']))['error']);
+    }
+
+    #[Test]
     public function a_hand_written_description_is_never_replaced(): void
     {
         $this->on();

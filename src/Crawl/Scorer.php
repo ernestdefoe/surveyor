@@ -4,8 +4,10 @@ namespace ErnestDefoe\Surveyor\Crawl;
 
 /**
  * A page's score out of 100: every check that fails takes its weight off.
- * The weights add up to 100 and are listed in the README, so an admin can
- * see exactly why a page scored what it did.
+ * The weights add up to 130, but some checks rule each other out (a title is
+ * missing, short or long, never two of them), so a page loses at most 80. They
+ * are listed in the README, so an admin can see exactly why a page scored
+ * what it did.
  */
 final class Scorer
 {
