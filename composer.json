@@ -54,7 +54,10 @@
                 "name": "fas fa-binoculars",
                 "backgroundColor": "#0f766e",
                 "color": "#ffffff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/tags"
+            ]
         },
         "flarum-cli": {
             "modules": {
